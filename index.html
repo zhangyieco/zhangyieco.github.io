@@ -1,1659 +1,199 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
-
+<!doctype html>
+<html lang="en">
 <head>
-<title>Yi Zhang - Home</title>
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Yi Zhang - Ph.D. in Social Security from Shanghai University of Finance and Economics (SUFE). Research interests: health economics, industrial organization, long-term care insurance.">
-<meta name="keywords" content="Yi Zhang, economics, health economics, industrial organization, long-term care insurance, SUFE">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Yi Zhang’s academic homepage. Research in health economics, empirical industrial organization, and long-term care insurance.">
 <meta name="author" content="Yi Zhang">
-<meta name="generator" content="Hugo 0.92.2" />
-
-  
-  
-
-  <script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  tex2jax: {
-    inlineMath: [['$','$'], ['\\(','\\)']],
-    displayMath: [['$$','$$'], ['\\[','\\]']],
-    processEscapes: true,
-    processEnvironments: true,
-    menuSettings: { zoom: "Double-Click" },
-    skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
-    TeX: { equationNumbers: { autoNumber: "AMS" },
-         extensions: ["AMSmath.js", "AMSsymbols.js"] }
-  }
-});
-</script>
-
-<script type="text/javascript"
-  src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-</script>
-
-
-<link rel="stylesheet" href="http://yui.yahooapis.com/pure/0.6.0/pure-min.css">
-
-<link rel="stylesheet" href="http://yui.yahooapis.com/pure/0.6.0/grids-responsive-min.css">
-
-
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-
-
-<link rel="stylesheet" href="https://zhangyieco.github.io/css/tufte.css">
-<link rel="stylesheet" href="https://zhangyieco.github.io/css/hugo-tufte.css">
-<link rel="stylesheet" href="https://zhangyieco.github.io/css/hugo-tufte-override.css">
-
+<title>Yi Zhang | Academic Homepage</title>
 <style>
-/* ========= Global (only this page) ========= */
-body{
-  background-color: rgb(255,255,247);
-  -webkit-font-smoothing: antialiased;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+:root {
+  color-scheme: light;
+  --ink: #292724;
+  --body: #47433e;
+  --muted: #686159;
+  --accent: #a54724;
+  --line: #e5dfd7;
+  --paper: #fffefd;
+  --serif: Georgia, "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  --sans: Arial, "Helvetica Neue", "PingFang SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 1.25rem; }
+body { margin: 0; background: var(--paper); color: var(--body); font: 1rem/1.66 var(--serif); }
+a { color: var(--accent); text-underline-offset: .19em; text-decoration-thickness: .075em; }
+a:hover { color: #77341c; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.skip { position: absolute; inset: .5rem auto auto .5rem; padding: .5rem 1rem; background: white; transform: translateY(-160%); z-index: 2; }
+.skip:focus { transform: translateY(0); }
+.shell { width: min(100% - 3rem, 930px); margin-inline: auto; }
+.masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem 2rem; padding: 1.35rem 0 1.3rem; border-bottom: 5px solid #383633; }
+.masthead h1 { margin: 0; font: 800 clamp(1.9rem, 5vw, 2.45rem)/1.05 var(--sans); letter-spacing: -.052em; text-transform: uppercase; }
+.masthead h1 a { color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .35rem 1.35rem; }
+nav a { font-size: .79rem; letter-spacing: .055em; text-transform: uppercase; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 255px); gap: clamp(2rem, 4vw, 3rem); align-items: start; margin-top: 2.25rem; padding-top: 1.85rem; border-top: 1px solid var(--line); }
+.intro h2 { color: var(--muted); font: 400 1.45rem/1.25 var(--serif); letter-spacing: .04em; text-transform: uppercase; margin: 0 0 1.15rem; }
+p { margin: 0 0 .8rem; }
+.intro p:last-child { margin: 0; }
+.section-heading { border-block: 1px solid var(--line); padding: .78rem 0; margin: 1.55rem 0 0; font: 600 1.35rem/1.25 var(--serif); color: var(--ink); }
+.group-heading { margin: .95rem 0 .05rem; color: var(--muted); font: 600 .72rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .1em; }
+.paper { border-bottom: 1px solid var(--line); padding: 1rem 0 .98rem; overflow-wrap: anywhere; }
+.paper:last-child { border-bottom: 0; }
+.paper h3 { margin: 0 0 .29rem; font: 600 1.04rem/1.42 var(--serif); }
+.paper h3 a { color: var(--ink); text-decoration: none; }
+.paper h3 a:hover { color: var(--accent); text-decoration: underline; }
+.byline, .paper-source { color: var(--muted); font-size: .94rem; margin: .08rem 0; }
+.paper-source span { margin-inline: .28rem; }
+details { margin-top: .36rem; }
+summary { color: var(--accent); cursor: pointer; font-size: .92rem; min-block-size: 28px; padding: .18rem 0; width: fit-content; }
+summary:hover { text-decoration: underline; }
+summary .open, details[open] summary .closed { display: none; }
+details[open] summary .open { display: inline; }
+.abstract { border-left: 2px solid var(--line); margin: .4rem 0 .15rem; padding-left: .95rem; font-size: .94rem; }
+.sidebar { font-size: .94rem; overflow-wrap: anywhere; }
+.sidebar img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+.side-block { padding-top: .8rem; margin-top: 1rem; border-top: 1px solid var(--line); }
+.side-block h2 { margin: 0 0 .6rem; color: var(--muted); font: 600 .72rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .095em; }
+.side-block p, .side-block li { margin: 0 0 .55rem; }
+.side-block ul { padding: 0; margin: 0; list-style: none; }
+.side-block .degree { color: var(--ink); font-weight: 600; display: block; }
+.side-block .year { color: var(--muted); }
+footer { margin-top: 2.2rem; padding: 1rem 0 1.6rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .87rem; }
+@media (max-width: 670px) {
+  .shell { width: calc(100% - 2rem); }
+  .masthead { align-items: flex-start; flex-direction: column; gap: .75rem; padding-top: 1.15rem; }
+  nav { column-gap: 1rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 30px; }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 1.35rem; margin-top: 1.25rem; padding-top: 1.25rem; }
+  .sidebar img { width: min(100%, 165px); }
+  .intro h2 { margin-bottom: .75rem; }
 }
-.section-title{
-  margin-top:40px;
-  margin-bottom:22px;
-  font-size:26px;
-  font-weight:600;
-  color:#1f2937;
-  border-bottom: 2px solid #e5e7eb;
-  padding-bottom: 8px;
-}
-.section-subtitle {
-  font-size: 20px;
-  font-weight: 600;
-  color: #4b5563;
-  margin-top: 30px;
-  margin-bottom: 20px;
-  padding-left: 10px;
-  border-left: 4px solid #bfa76f;
-}
-
-/* ========= Top Navigation Bar ========= */
-.top-navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  background-color: #ffffff;
-  border-bottom: 1px solid #e5e7eb;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
-  z-index: 1000;
-  padding: 0;
-}
-
-.navbar-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  height: 70px;
-}
-
-.navbar-brand {
-  display: flex;
-  flex-direction: column;
-}
-
-.navbar-name {
-  font-size: 22px;
-  font-weight: 700;
-  color: #1f2937;
-  margin: 0;
-  line-height: 1.2;
-}
-
-.navbar-title {
-  font-size: 14px;
-  color: #6b7280;
-  font-weight: 400;
-  margin-top: 2px;
-}
-
-.navbar-nav ul {
-  display: flex;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  gap: 30px;
-  flex-wrap: nowrap;
-  white-space: nowrap;
-}
-
-.nav-link {
-  color: #4b5563;
-  text-decoration: none;
-  font-weight: 500;
-  font-size: 16px;
-  padding: 8px 0;
-  position: relative;
-  transition: color 0.2s ease;
-}
-
-.nav-link:hover {
-  color: #1f2937;
-}
-
-.nav-link.active {
-  color: #1f2937;
-  font-weight: 600;
-}
-
-/* ========= Paper Cards (keep for consistency) ========= */
-   .paper-card {
-     border-radius: 12px;
-     padding: 28px;
-     margin: 0 auto 30px;
-     width: 80%;
-     box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
-     transition: transform 0.3s ease, box-shadow 0.3s ease;
-     background-color: #ffffff;
-     border: 1px solid #e5e7eb;
-     position: relative;
-     overflow: hidden;
-   }
-   
-   .paper-card.published {
-     background-color: #f7faf7;
-   }
-   
-   .paper-card.working {
-     background-color: #f7f9ff;
-   }
-.paper-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 6px;
-  height: 100%;
-  background: linear-gradient(to bottom, #bfa76f, #d97706);
-}
-.paper-card.published::before {
-  background: linear-gradient(to bottom, #10b981, #059669);
-}
-.paper-card.working::before {
-  background: linear-gradient(to bottom, #3b82f6, #1d4ed8);
-}
-.paper-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
-}
-
-.paper-title {
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 12px;
-  color: #1f2937;
-  line-height: 1.3;
-}
-.paper-title a {
-  color: #1f2937;
-  text-decoration: none;
-  border: none;
-  transition: color 0.2s ease;
-}
-.paper-title a:hover {
-  color: #bfa76f;
-  text-decoration: none;
-  border: none;
-}
-
-  .paper-meta {
-    color: #6b7280;
-    font-size: 15px;
-    margin-bottom: 8px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    white-space: nowrap;
-    overflow-x: auto;
-  }
-.paper-journal {
-  background-color: #f3f4f6;
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-weight: 600;
-  color: #374151;
-  font-size: 14px;
-}
-.paper-year {
-  background-color: #e5e7eb;
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-weight: 500;
-  color: #4b5563;
-  font-size: 14px;
-}
-.paper-authors {
-  color: #4b5563;
-  font-size: 15px;
-}
-.paper-authors strong {
-  color: #1f2937;
-  font-weight: 700;
-}
-
-.paper-abstract {
-  font-size: 15px;
-  line-height: 1.7;
-  color: #4b5563;
-  margin: 20px 0;
-  padding: 20px;
-  background-color: #f9fafb;
-  border-radius: 8px;
-  border-left: 4px solid #e5e7eb;
-  display: none;
-}
-
-.paper-abstract.expanded {
-  display: block;
-}
-
-.abstract-toggle {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 6px 16px;
-  background-color: #f3f4f6;
-  color: #4b5563;
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  font-family: inherit;
-}
-
-.abstract-toggle:hover {
-  background-color: #e5e7eb;
-  color: #1f2937;
-}
-
-.paper-links {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-top: 20px;
-}
-.paper-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 16px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 14px;
-  font-family: inherit;
-  transition: all 0.2s ease;
-  border: 2px solid transparent;
-}
-.paper-link.pdf {
-  background-color: #dc2626;
-  color: white;
-}
-.paper-link.pdf:hover {
-  background-color: #b91c1c;
-  transform: translateY(-2px);
-}
-.paper-link.journal {
-  background-color: #2563eb;
-  color: white;
-}
-.paper-link.journal:hover {
-  background-color: #1d4ed8;
-  transform: translateY(-2px);
-}
-.paper-link.working {
-  background-color: #7c3aed;
-  color: white;
-}
-.paper-link.working:hover {
-  background-color: #6d28d9;
-  transform: translateY(-2px);
-}
-.paper-link.request {
-  background-color: #059669;
-  color: white;
-}
-.paper-link.request:hover {
-  background-color: #047857;
-  transform: translateY(-2px);
-}
-
-/* ========= New Button Styles ========= */
-.btn {
-  display: inline-block;
-  font-weight: 500;
-  text-align: center;
-  white-space: nowrap;
-  vertical-align: middle;
-  user-select: none;
-  border: 1px solid transparent;
-  padding: 0.375rem 0.75rem;
-  font-size: 0.875rem;
-  line-height: 1.5;
-  border-radius: 0.25rem;
-  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
-  text-decoration: none;
-  cursor: pointer;
-}
-.btn-outline-primary {
-  color: #007bff;
-  background-color: transparent;
-  background-image: none;
-  border-color: #007bff;
-}
-.btn-outline-primary:hover {
-  color: #fff;
-  background-color: #007bff;
-  border-color: #007bff;
-}
-
-/* ========= Spacing Utilities ========= */
-.my-1 {
-  margin-top: 0.25rem;
-  margin-bottom: 0.25rem;
-}
-.mr-1 {
-  margin-right: 0.25rem;
-}
-
-.paper-badge {
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-bottom: 12px;
-}
-.badge-published {
-  background-color: #d1fae5;
-  color: #065f46;
-}
-.badge-working {
-  background-color: #dbeafe;
-  color: #1e40af;
-}
-
-/* ========= Footer ========= */
-.page-footer {
-  margin: 60px 0 30px;
-  text-align: center;
-  font-size: 14px;
-  color: #6b7280;
-  padding-top: 30px;
-  border-top: 1px solid #e5e7eb;
-}
-.page-footer a {
-  color: #2563eb;
-  text-decoration: none;
-}
-.page-footer a:hover {
-  text-decoration: underline;
-}
-
-/* ========= Responsive ========= */
- @media (max-width: 768px) {
-    .paper-card {
-      width: 90%;
-      padding: 20px;
-      margin: 0 auto 30px;
-    }
-   .paper-title {
-    font-size: 20px;
-    margin-bottom: 12px;
-  }
-  .paper-abstract {
-    font-size: 14px;
-    padding: 15px;
-  }
-  .section-title {
-    font-size: 24px;
-  }
-  .paper-links {
-    gap: 8px;
-  }
-  .paper-link {
-    padding: 6px 12px;
-    font-size: 13px;
-  }
-}
-
-/* ========= Navigation Active State ========= */
-nav.menu ul li a.active {
-  color: #bfa76f;
-  font-weight: 600;
-  border-bottom: 2px solid #bfa76f;
-}
-
-/* ========= Two Column Layout ========= */
-.research-container {
-  display: flex;
-  gap: 50px;
-  margin-top: 40px;
-}
-
-.research-sidebar {
-  flex: 0 0 30%;
-  max-width: 300px;
-  position: sticky;
-  top: 40px;
-  align-self: flex-start;
-  height: fit-content;
-}
-
-.research-content {
-  flex: 0 0 70%;
-  max-width: 70%;
-}
-
-.sidebar-title {
-  font-size: 18px;
-  font-weight: 600;
-  color: #1f2937;
-  margin-bottom: 20px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #e5e7eb;
-}
-
-.sidebar-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.sidebar-link {
-  display: flex;
-  align-items: center;
-  padding: 12px 16px;
-  color: #4b5563;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: all 0.2s ease;
-  font-weight: 500;
-  border-left: 3px solid transparent;
-}
-
-.sidebar-link:hover {
-  background-color: #f3f4f6;
-  color: #1f2937;
-  border-left-color: #bfa76f;
-}
-
-.sidebar-link.active {
-  background-color: #fef3c7;
-  color: #92400e;
-  border-left-color: #d97706;
-  font-weight: 600;
-}
-
-.sidebar-link i {
-  margin-right: 10px;
-  font-size: 16px;
-  width: 20px;
-  text-align: center;
-}
-
-/* ========= Responsive ========= */
-@media (max-width: 768px) {
-  .research-container {
-    flex-direction: column;
-    gap: 30px;
-  }
-  
-  .research-sidebar {
-    flex: 0 0 100%;
-    max-width: 100%;
-    position: static;
-  }
-  
-  .research-content {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
-  
-   .paper-card {
-     width: 90%;
-     padding: 20px;
-     margin: 0 auto 30px;
-   }
-  .paper-title {
-    font-size: 20px;
-    margin-bottom: 12px;
-  }
-  .paper-abstract {
-    font-size: 14px;
-    padding: 15px;
-  }
-  .section-title {
-    font-size: 24px;
-  }
-  .paper-links {
-    gap: 8px;
-  }
-  .paper-link {
-    padding: 6px 12px;
-    font-size: 13px;
-  }
-}
-
-/* ========= About Page Specific ========= */
-.about-container {
-  display: flex;
-  gap: 50px;
-  margin-top: 40px;
-}
-
-.about-sidebar {
-  flex: 0 0 30%;
-  max-width: 300px;
-  position: sticky;
-  top: 40px;
-  align-self: flex-start;
-  height: fit-content;
-}
-
-  .about-content {
-    flex: 0 0 70%;
-    max-width: 70%;
-  }
-
-  .about-profile-grid {
-    display: flex;
-    gap: 60px;
-    margin-top: 30px;
-    align-items: flex-start;
-  }
-
-  .about-merged-grid {
-    display: flex;
-    gap: 40px;
-    margin-top: 30px;
-    align-items: flex-start;
-  }
-
-  .about-intro {
-    flex: 1;
-  }
-
-  .about-education {
-    flex: 1;
-    max-width: 400px;
-  }
-
-  .about-photo {
-    flex: 0 0 25%;
-    max-width: 250px;
-  }
-
-  .profile-image {
-    width: 100%;
-    border-radius: 12px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-  }
-
-  .about-text {
-    flex: 1;
-  }
-
-  .about-education-grid {
-    display: flex;
-    gap: 60px;
-    margin-top: 30px;
-    align-items: flex-start;
-  }
-
-  .about-column {
-    flex: 1;
-  }
-
-  .education-column {
-    flex: 1;
-  }
-
-  .education-title {
-    font-size: 20px;
-    font-weight: 600;
-    color: #1f2937;
-    margin-bottom: 24px;
-    padding-bottom: 8px;
-    border-bottom: 2px solid #e5e7eb;
-  }
-
-  .education-list {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .education-item {
-    padding: 20px;
-    border-radius: 8px;
-    background-color: #ffffff;
-    border: 1px solid #e5e7eb;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-    transition: box-shadow 0.2s ease;
-  }
-
-  .education-item:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  }
-
-  .education-degree {
-    font-size: 18px;
-    font-weight: 700;
-    color: #1f2937;
-    margin-bottom: 8px;
-    line-height: 1.4;
-  }
-
-   .education-school {
-     font-size: 16px;
-     color: #4b5563;
-     margin-bottom: 6px;
-     line-height: 1.4;
-   }
-
-   .education-period {
-     font-size: 15px;
-     color: #6b7280;
-     font-weight: 500;
-   }
-
-  /* About Composite Layout */
-   .about-composite-layout {
-     display: flex;
-     gap: 40px;
-     margin-top: 40px;
-     align-items: flex-start;
-   }
-
-   .about-left-panel {
-     flex: 0 0 240px;
-     text-align: center;
-   }
-
-  .profile-image-container {
-    margin-bottom: 30px;
-  }
-
-  .profile-image-circle {
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    object-fit: cover;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-    border: 4px solid #ffffff;
-  }
-
-  .personal-info {
-    margin-top: 20px;
-  }
-
-  .personal-name {
-    font-size: 24px;
-    font-weight: 700;
-    color: #1f2937;
-    margin-bottom: 8px;
-  }
-
-  .personal-title {
-    font-size: 18px;
-    color: #4b5563;
-    margin-bottom: 8px;
-    font-weight: 500;
-  }
-
-  .personal-affiliation {
-    font-size: 15px;
-    color: #6b7280;
-    margin-bottom: 30px;
-    line-height: 1.5;
-  }
-
-  .contact-links {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .contact-link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 12px 16px;
-    color: #4b5563;
-    text-decoration: none;
-    border-radius: 8px;
-    border: 1px solid #e5e7eb;
-    background-color: #f9fafb;
-    transition: all 0.2s ease;
-    font-weight: 500;
-  }
-
-  .contact-link:hover {
-    background-color: #f3f4f6;
-    color: #1f2937;
-    border-color: #d1d5db;
-  }
-
-  .contact-link i {
-    font-size: 16px;
-    width: 20px;
-  }
-
-   .about-right-panel {
-     flex: 1;
-     width: 100%;
-     max-width: 100%;
-   }
-
-   .biography-section {
-     margin-bottom: 40px;
-     width: 100%;
-   }
-
-   .biography-text {
-     font-size: 16px;
-     line-height: 1.8;
-     color: #374151;
-     width: 100%;
-     max-width: 100%;
-   }
-
-   .biography-text p {
-     margin-bottom: 20px;
-     width: 100%;
-   }
-
-   .interests-education-grid {
-     display: flex;
-     gap: 0;
-   }
-
-    .interests-section,
-    .education-section {
-      box-sizing: border-box;
-      padding: 0 15px;
-    }
-   
-    .interests-section {
-      flex: 4;
-      padding-right: 15px;
-      padding-left: 0;
-    }
-   
-    .education-section {
-      flex: 6;
-      padding-left: 15px;
-      padding-right: 0;
-    }
-
-  .about-right-panel .section-subtitle {
-    font-size: 20px;
-    font-weight: 600;
-    color: #1f2937;
-    margin-bottom: 20px;
-    padding-bottom: 8px;
-    border-bottom: 2px solid #e5e7eb;
-  }
-
-  .interests-list {
-    list-style: none;
-    padding-left: 0;
-    margin: 0;
-  }
-
-   .interests-list li {
-     display: flex;
-     align-items: center;
-     margin-bottom: 12px;
-     color: #4b5563;
-     font-size: 17px;
-   }
-
-  .interests-list i {
-    color: #bfa76f;
-    font-size: 8px;
-    margin-right: 12px;
-  }
-
-  .education-timeline {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .education-entry {
-    display: flex;
-    gap: 16px;
-  }
-
-  .education-icon {
-    flex: 0 0 24px;
-    margin-top: 4px;
-  }
-
-  .education-icon i {
-    color: #bfa76f;
-    font-size: 18px;
-  }
-
-  .education-details {
-    flex: 1;
-  }
-
-   .education-degree {
-     font-size: 17px;
-     font-weight: 600;
-     color: #1f2937;
-     margin-bottom: 4px;
-   }
-
-    .education-school {
-      font-size: 16px;
-      color: #4b5563;
-      margin-bottom: 4px;
-    }
-
-   .education-period {
-     font-size: 15px;
-     color: #6b7280;
-     font-weight: 500;
-   }
-
-  .profile-img, .profile-image {
-    border-radius: 12px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
-    margin-bottom: 30px;
-    width: 100%;
-    max-width: 300px;
-  }
-
-.bio-text {
-  font-size: 16px;
-  line-height: 1.8;
-  color: #374151;
-  word-break: normal;
-  overflow-wrap: break-word;
-}
-
-.bio-text p {
-  margin-bottom: 20px;
-}
-
-.bio-text a {
-  color: #2563eb;
-  text-decoration: none;
-  border-bottom: 1px solid #dbeafe;
-}
-
-.bio-text a:hover {
-  color: #1d4ed8;
-  border-bottom-color: #2563eb;
-}
-
-.contact-info {
-  margin-top: 30px;
-  padding: 20px;
-  background-color: #f9fafb;
-  border-radius: 8px;
-  border-left: 4px solid #bfa76f;
-}
-
-.contact-info h3 {
-  margin-top: 0;
-  margin-bottom: 15px;
-  color: #1f2937;
-}
-
-.contact-info ul {
-  list-style: none;
-  padding-left: 0;
-}
-
-.contact-info li {
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-}
-
-.contact-info i {
-  margin-right: 10px;
-  color: #6b7280;
-  width: 20px;
-}
-
-/* ========= Responsive for About ========= */
-@media (max-width: 768px) {
-  .about-container {
-    flex-direction: column;
-    gap: 30px;
-  }
-  
-  .about-sidebar {
-    flex: 0 0 100%;
-    max-width: 100%;
-    position: static;
-  }
-  
-  .about-content {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
-  
-  .profile-img {
-    max-width: 250px;
-  }
-}
-
-
-
-
-
-
-
-.contact-info {
-  margin-top: auto;
-  padding: 20px;
-  background-color: #f9fafb;
-  border-radius: 8px;
-  border-left: 4px solid #bfa76f;
-}
-
-.contact-info h3 {
-  margin-top: 0;
-  margin-bottom: 15px;
-  color: #1f2937;
-}
-
-.contact-info ul {
-  list-style: none;
-  padding-left: 0;
-}
-
-.contact-info li {
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-}
-
-.contact-info i {
-  margin-right: 10px;
-  color: #6b7280;
-  width: 20px;
-}
-
-      /* Main Content */
-       .main-content {
-         max-width: 1400px;
-         margin: 0 auto;
-         padding: 100px 30px 60px;
-         width: 100%;
-         box-sizing: border-box;
-       }
-
- .content-section {
-   margin-bottom: 60px;
-   width: 100%;
-   border-radius: 12px;
-   padding: 40px 0;
- }
-
- #about {
-   background-color: #fffff7;
- }
-
- #publications {
-   background-color: #f8f9fa;
- }
-
- #publications .section-title,
- #working-papers .section-title {
-   margin-top: 20px;
- }
-
- #working-papers {
-   background-color: #f0f2f5;
- }
-
- /* Full-width background for sections */
- #about, #publications, #working-papers {
-   position: relative;
- }
- 
- #about::before, #publications::before, #working-papers::before {
-   content: '';
-   position: absolute;
-   top: 0;
-   left: 50%;
-   right: 50%;
-   margin-left: -50vw;
-   margin-right: -50vw;
-   width: 100vw;
-   height: 100%;
-   background-color: inherit;
-   z-index: -1;
-   border-radius: 12px;
- }
-
- .content-section:last-of-type {
-   margin-bottom: 40px;
- }
-
- #about {
-   background-color: #fffff7;
- }
-
- #publications {
-   background-color: #f8f9fa;
- }
-
- #working-papers {
-   background-color: #f0f2f5;
- }
-
- #publications .section-title,
- #working-papers .section-title {
-   margin-top: 20px;
- }
-
- .content-section:last-of-type {
-   margin-bottom: 40px;
- }
-
-
-
-/* Responsive Design */
- @media (max-width: 1024px) {
-   .main-content {
-     padding: 60px 30px;
-   }
- }
-
- @media (max-width: 768px) {
-
-   
-   .main-content {
-     margin-left: 0;
-     padding: 90px 20px 40px;
-     width: 100%;
-   }
-     
-    .content-section {
-      margin-bottom: 60px;
-      padding: 30px 0;
-    }
-    
-    /* Reset full-width background on mobile */
-    #about, #publications, #working-papers {
-      width: 100%;
-      margin-left: 0;
-      margin-right: 0;
-      padding-left: 0;
-      padding-right: 0;
-      position: static;
-    }
-    
-    #about::before, #publications::before, #working-papers::before {
-      display: none;
-    }
-
-  /* Top navbar mobile adjustments */
-  .navbar-container {
-    padding: 0 20px;
-    height: 60px;
-  }
-
-  .navbar-nav ul {
-    gap: 20px;
-  }
-
-  .nav-link {
-    font-size: 15px;
-  }
-
-  .about-profile-grid,
-  .about-merged-grid {
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .about-education {
-    max-width: 100%;
-  }
-
-  .education-item {
-    padding: 18px;
-  }
-
-  /* About composite layout mobile adjustments */
-  .about-composite-layout {
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .about-left-panel {
-    flex: 0 0 auto;
-    width: 100%;
-  }
-
-  .profile-image-circle {
-    width: 180px;
-    height: 180px;
-  }
-
-   .interests-education-grid {
-     flex-direction: column;
-     gap: 40px;
-   }
-   
-   .interests-section,
-   .education-section {
-     padding: 0;
-   }
-
-  .contact-links {
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .contact-link {
-    flex: 1;
-    min-width: 120px;
-    max-width: 160px;
-  }
-}
-
-
 </style>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  // Set active link based on current page
-  const currentPath = window.location.pathname;
-  const sidebarLinks = document.querySelectorAll('.sidebar-link');
-  
-  sidebarLinks.forEach(link => {
-    const linkPath = link.getAttribute('href');
-    // For homepage
-    if (currentPath === '/' && linkPath === '/') {
-      link.classList.add('active');
-    }
-    // For other pages
-    else if (currentPath.startsWith(linkPath) && linkPath !== '/') {
-      link.classList.add('active');
-    }
-  });
-  
-  // Smooth scrolling for anchor links (if any)
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      e.preventDefault();
-      const targetId = this.getAttribute('href').substring(1);
-      const targetElement = document.getElementById(targetId);
-      if (targetElement) {
-        window.scrollTo({
-          top: targetElement.offsetTop - 100,
-          behavior: 'smooth'
-        });
-      }
-    });
-  });
-});
-
-function toggleAbstract(button) {
-  const abstract = button.parentElement.querySelector('.paper-abstract');
-  if (abstract.classList.contains('expanded')) {
-    abstract.classList.remove('expanded');
-  } else {
-    abstract.classList.add('expanded');
-  }
-}
-</script>
-
 </head>
-
-<body>
-  <!-- Top Navigation Bar -->
-  <header class="top-navbar">
-    <div class="navbar-container">
-      <div class="navbar-brand">
-        <h1 class="navbar-name">Yi Zhang</h1>
-        <span class="navbar-title">Ph.D.</span>
-      </div>
-       <nav class="navbar-nav">
-        <ul>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="/files/cv2026.pdf" class="nav-link" target="_blank" rel="noopener">CV</a></li>
-          <li><a href="#publications" class="nav-link">Publications</a></li>
-          <li><a href="#working-papers" class="nav-link">Working Papers</a></li>
-        </ul>
-      </nav>
-    </div>
+<body id="top">
+<a class="skip" href="#about">Skip to content</a>
+<div class="shell">
+  <header class="masthead">
+    <h1><a href="/">Yi Zhang</a></h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">Home</a>
+      <a href="#working-papers">Working Papers</a>
+      <a href="#publications">Publications</a>
+      <a href="/files/cv2026.pdf">CV</a>
+    </nav>
   </header>
-
-  <!-- Main Content Area -->
-  <main class="main-content">
-      <!-- About Section -->
-      <section id="about" class="content-section">
-
-        <div class="about-composite-layout">
-          <!-- Left Panel: Circular Photo & Personal Info -->
-          <div class="about-left-panel">
-            <div class="profile-image-container">
-              <img src="/zhangyi2026.jpg" alt="Yi Zhang" class="profile-image-circle">
-            </div>
-            <div class="personal-info">
-              <h2 class="personal-name">Yi Zhang</h2>
-              <div class="personal-title">Ph.D.</div>
-              <div class="personal-affiliation">Shanghai University of Finance and Economics</div>
-               <div class="contact-links">
-                 <a href="mailto:zhangyieco@gmail.com" class="contact-link">
-                   <i class="fa fa-envelope"></i> Email
-                 </a>
-                 <a href="/files/cv2026.pdf" target="_blank" rel="noopener" class="contact-link">
-                   <i class="fa fa-file-pdf-o"></i> CV
-                 </a>
-               </div>
-            </div>
-          </div>
-
-          <!-- Right Panel: Biography, Interests, Education -->
-          <div class="about-right-panel">
-            <!-- Biography Section -->
-            <div class="biography-section">
-              <h3 class="section-subtitle">Biography</h3>
-              <div class="biography-text">
-                <p>Welcome. I am a Ph.D. in Social Security from Shanghai University of Finance and Economics (SUFE,上海财经大学). My research focuses on health economics and industrial organization, with particular interest in long-term care insurance, pharmaceutical reforms, and the economic impact of social security policies.</p>
-
-              </div>
-            </div>
-
-            <!-- Interests & Education Grid -->
-            <div class="interests-education-grid">
-              <!-- Interests Section -->
-              <div class="interests-section">
-                <h3 class="section-subtitle">Interests</h3>
-                 <ul class="interests-list">
-                   <li><i class="fa fa-circle"></i> Health Economics</li>
-                   <li><i class="fa fa-circle"></i> Empirical Industrial Organization</li>
-                 </ul>
-              </div>
-
-              <!-- Education Section -->
-              <div class="education-section">
-                <h3 class="section-subtitle">Education</h3>
-                <div class="education-timeline">
-                  <div class="education-entry">
-                    <div class="education-icon">
-                      <i class="fa fa-graduation-cap"></i>
-                    </div>
-                    <div class="education-details">
-                      <div class="education-degree">Ph.D. in Social Security</div>
-                      <div class="education-school">Shanghai University of Finance and Economics</div>
-                      <div class="education-period">2022-2026</div>
-                    </div>
-                  </div>
-                  <div class="education-entry">
-                    <div class="education-icon">
-                      <i class="fa fa-graduation-cap"></i>
-                    </div>
-                    <div class="education-details">
-                       <div class="education-degree">M.A. in Experimental Economics</div>
-                      <div class="education-school">Shaanxi Normal University</div>
-                      <div class="education-period">2019-2022</div>
-                    </div>
-                  </div>
-                  <div class="education-entry">
-                    <div class="education-icon">
-                      <i class="fa fa-graduation-cap"></i>
-                    </div>
-                    <div class="education-details">
-                       <div class="education-degree">B.A. in Marketing</div>
-                      <div class="education-school">Xi'an University of Posts and Telecommunications</div>
-                      <div class="education-period">2015-2019</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <div class="layout">
+    <main>
+      <section class="intro" id="about">
+        <h2>Home</h2>
+        <p>Welcome. I am a Ph.D. in Social Security from Shanghai University of Finance and Economics (SUFE,上海财经大学). My research focuses on health economics and industrial organization, with particular interest in long-term care insurance, pharmaceutical reforms, and the economic impact of social security policies.</p>
+        <p><a href="/files/cv2026.pdf">Curriculum Vitae</a></p>
       </section>
-
-
-
-
-
-      <!-- Publications Section -->
-      <section id="publications" class="content-section">
-        <h1 class="section-title">Publications</h1>
-        
-        <!-- English Publications -->
-        <h2 class="section-subtitle">English Publications</h2>
-        
-        <div class="paper-card published">
-          <div class="paper-badge badge-published">Published</div>
-          <div class="paper-title">
-            <a href="/files/research/JAE_2021.pdf" target="_blank" rel="noopener">
-                The Impact of Parental Migration on Non-Cognitive Abilities of Left-Behind Children in Northwestern China
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">Journal of Asian Economics</span>
-            <span class="paper-year">2021</span>
-            <span class="paper-authors">Han Liu, Fang Chang, Hannah Corn, <strong>Yi Zhang</strong>, Yaojiang Shi</span>
-          </div>
-          <div class="paper-abstract">
-            Despite the vast literature surrounding various aspects of left behind children (LBC)’s development in China, very few studies have examined the development of, and impact on their non-cognitive abilities as a result of parental migration. Using survey data consisting of 5002 eighth graders from 160 middle schools in northwestern China, this paper investigates how parental migration affects children’s non-cognitive abilities, as is measured by Big Five components of conscientiousness, extraversion, neuroticism, agreeableness, and openness, as well as children’s grit. We narrow our analysis to long run and short run migration subsamples and use the propensity score matching method to address the potential selection bias issue. Our results show that mother’s migration is particularly harmful to the development of children’s non-cognitive abilities, as mother is usually the primary caregiver and mother’s migration makes less economic contribution to the family. In the long run, LBC with migrant mother tend to have lower levels of conscientiousness and grit; they also have higher level of neuroticism (or lower level of emotional stability). In the short run, when mother migrates, children tend to have lower levels of conscientiousness, agreeableness and openness.
-          </div>
-
-        </div>
-
-        <div class="paper-card published">
-          <div class="paper-badge badge-published">Published</div>
-          <div class="paper-title">
-            <a href="/files/research/JAE_2025_peer_effect.pdf" target="_blank" rel="noopener">
-               The Peer Effect on the Academic Performance of Rural Left-Behind Children
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">Journal of Asian Economics</span>
-            <span class="paper-year">2025</span>
-            <span class="paper-authors">Fang Chang, Yajie Wang, Yanan Huo, Songyan Zhang, <strong>Yi Zhang</strong>, Jian Liu</span>
-          </div>
-          <div class="paper-abstract">
-            In the context of China's dual economic structure, rural left-behind children often face prolonged parental absence, increasing their reliance on peer influence. This paper explores peer effects on math achievement using an instrumental variable approach, based on a sample of 2604 rural primary students in Shaanxi province. The results show that peers' math performance significantly improves left-behind children's scores by 0.678 standard deviations, with the strongest influence from their first- and second-best friends. Heterogeneity analysis reveals that peer effects are stronger among left-behind girls, non-boarding students, and those with moderate baseline academic performance. Mechanism analysis suggests that peer influence work through enhanced perceptions of mathematics, increased learning confidence, and improved study habits. These findings highlight the need to address educational challenges faced by left-behind children to enhance rural human capital development.
-          </div>
-
-         </div>
-        
-        <!-- Chinese Publications -->
-        <h2 class="section-subtitle">Chinese Publications</h2>
-        
-        <div class="paper-card published">
-          <div class="paper-badge badge-published">Published</div>
-          <div class="paper-title">
-            <a href="/files/research/LTC_supply_sh.pdf" target="_blank" rel="noopener">
-              长期护理保险与老年照护机构供给：基于S市试点的证据
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">社会科学</span>
-            <span class="paper-year">2021</span>
-            <span class="paper-authors">余央央，<strong>张毅</strong>，封进</span>
-          </div>
-          <div class="paper-abstract">
-            引导照护供给资源合理配置是长护险制度可持续发展的关键问题之一。文章利用长护险某试点城市1152家照护机构数据，考察待遇给付模式对不同类型照护机构供给的影响。采用双重差分法的实证结果显示，优先针对居家照护提供待遇给付会引导此类机构供给率先增加。进一步，当长护险覆盖对象从城镇职工医保参保人扩大至城乡居民医保参保人时，郊区农村的居家照护机构供给随之增加，集中指数测度结果表明城乡配置不均有所缓解。文章研究表明，长护险对养老服务供给侧改革有积极作用，要进一步优化长护险制度，以提升养老服务供给能力。
-          </div>
-          <div class="paper-links">
-            <a href="/files/research/LTC_supply_sh.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-              PDF
-            </a>
-          </div>
-        </div>
-
-        <div class="paper-card published">
-          <div class="paper-badge badge-published">Published</div>
-          <div class="paper-title">
-            <a href="/files/research/整合型照护与医疗费用控制.pdf" target="_blank" rel="noopener">
-              整合型照护与医疗费用控制——基于"认知友好社区"试点的研究
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">财经研究</span>
-            <span class="paper-year">2024</span>
-            <span class="paper-authors">余央央，翟颖，<strong>张毅</strong></span>
-          </div>
-          <div class="paper-abstract">
-            整合型照护有助于提高医疗服务效率,其成为控制医疗费用过快增长的重要途径。文章利用"认知友好社区"试点,考察这一针对慢性病防治的整合型照护模式对医疗服务利用的影响,并进行福利分析。文章使用某典型城市的老年照护统一需求评估、医保账户等数据,采用双重差分的方法,研究发现"认知友好社区"试点会使失能老人住院概率降低3%。进一步结合长期护理保险制度以及相关的异质性分析,研究发现"认知友好社区"试点对男性、城镇职工医疗保险参保人、中重度失能人群住院次数的影响更为明显。文章的影响机制是通过信息效应改善健康行为和跨部门照护资源协作来提高照护质量。最终福利分析发现,"认知友好社区"试点不仅提高失能老人的健康水平,且具有较好的经济效应。文章研究表明,促进以社区为重点的整合型照护模式发展具有推广示范作用,未来应大力推广跨部门协作。文章结论对于解决老龄化问题和医疗服务体系改革具有一定的参考意义。
-          </div>
-          <div class="paper-links">
-             <a href="/files/research/整合型照护与医疗费用控制.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-               PDF
-             </a>
-          </div>
-        </div>
-
-        <div class="paper-card published">
-          <div class="paper-badge badge-published">Published</div>
-          <div class="paper-title">
-            <a href="/files/research/长护险资源配置效应.pdf" target="_blank" rel="noopener">
-              长期护理保险的资源配置效应——基于制度激励与照护机构市场进入的研究
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">经济学（季刊）</span>
-            <span class="paper-year">2025</span>
-            <span class="paper-authors">余央央，<strong>张毅</strong>，封进</span>
-          </div>
-          <div class="paper-abstract">
-            本文从理论上刻画长期护理保险对供方经济激励及市场进入的影响机理,并进行实证检验。研究发现长期护理保险促进医疗类居家机构、养老院供给,不影响提供生活照料的社区机构供给,改善了"重生活照料、轻医疗护理"格局;进一步研究发现待遇水平、报销方式对医疗照护资源的配置能力更强,在促进特定机构供给中呈不同时效性。长期护理保险带来区域配置不均主要是营利性机构更会选择进入发达地区。本文从长期护理保险制度设计的角度为优化照护资源配置提供启示。
-          </div>
-          <div class="paper-links">
-            <a href="/files/research/长护险资源配置效应.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-              PDF
-            </a>
-          </div>
-        </div>
+      <section id="working-papers">
+        <h2 class="section-heading">Working Papers</h2>
+        <article class="paper" lang="zh-Hans">
+          <h3><a href="/files/workingpapers/ltci_county_supply.pdf">长期护理保险与县域照护供给：基于不同所有制机构竞争视角</a></h3>
+          <p class="byline">张毅，余央央</p>
+          <p class="paper-source"><cite>Working Paper</cite>, 2025 <span aria-hidden="true">·</span> <a href="/files/workingpapers/ltci_county_supply.pdf" aria-label="PDF: 长期护理保险与县域照护供给：基于不同所有制机构竞争视角">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">建立城乡统筹的长期护理保险制度，对于推进我国县域农村养老服务体系建设具有重要的现实意义。本文考察了长护险覆盖农村居民对县域老年照护机构供给的影响，并结合市场进入的结构模型分析不同所有制照护机构间的策略互动行为以及竞争效应。基于全国县域照护机构注册等数据，采用双重差分法分析发现长护险覆盖农村居民能显著促进县域营利性照护机构供给，但不影响非营利性照护机构供给，主要在于营利性照护机构受到更大的经济激励。结构估计表明不同所有制照护机构间的非对称竞争会改变以非营利机构为主的县域老年照护市场格局。反事实研究表明，长护险在县域全面推广将提高照护供给规模与市场化水平，并改善县域间照护资源配置不均。本文为推动在农村实施长护险制度、实现“乡村振兴”与促进银发经济提供了经验证据和政策参考。</div>
+          </details>
+        </article>
+        <article class="paper">
+          <h3><a href="/files/workingpapers/pharmaceutical_reform_pharmacy_supply.pdf">Pharmaceutical Reform and Retail Pharmacy Supply: Evidence from Separation of Prescribing and Dispensing in China</a></h3>
+          <p class="byline">Yangyang Yu, Ying Zhai, <strong>Yi Zhang</strong> (corresponding author)</p>
+          <p class="paper-source"><cite>Working Paper</cite>, 2025 <span aria-hidden="true">·</span> <a href="/files/workingpapers/pharmaceutical_reform_pharmacy_supply.pdf" aria-label="PDF: Pharmaceutical Reform and Retail Pharmacy Supply: Evidence from Separation of Prescribing and Dispensing in China">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">A key concern regarding pharmaceutical reforms—particularly the separation of prescribing and dispensing—is that they may inadvertently reduce access to medicines. This paper provides the first empirical evidence showing that retail pharmacies can effectively offset the gap in medicine supply left by physicians under such reforms. Leveraging the staggered implementation of China’s pharmaceutical reform, we find that the policy significantly increased the net entry of retail pharmacies, with an average county-level increase of about 1.5 pharmacies (roughly 20% relative to the baseline mean). This expansion substantially improved access to medicines. The effect was more pronounced in counties where the reform created stronger financial incentives for retail pharmacies. However, most of the growth occurred in economically and medically better-resourced regions, raising concerns about potential unintended equity consequences.</div>
+          </details>
+        </article>
+        <article class="paper">
+          <h3><a href="/files/workingpapers/ltci_beds_occupancy.pdf">More Beds, Lower Occupancy? The Effect of Public Long-Term Care Insurance on Provider Behavior</a></h3>
+          <p class="byline">Tianli Yang, Yangyang Yu, <strong>Yi Zhang</strong> (co-first author & corresponding author)</p>
+          <p class="paper-source"><cite>Working Paper</cite>, 2025 <span aria-hidden="true">·</span> <a href="/files/workingpapers/ltci_beds_occupancy.pdf" aria-label="PDF: More Beds, Lower Occupancy? The Effect of Public Long-Term Care Insurance on Provider Behavior">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">Using county-level data on facility-based eldercare providers in China, we examine how China’s Long-Term Care Insurance (LTCI) reform affects provider behavior along the intensive margin. Employing both parametric and nonparametric event-study approaches, we estimate the dynamic effects of LTCI on institutional capacity, workforce composition, and utilization. We find that the reform significantly increases both the number of eldercare institutions and overall bed capacity. It also reshapes staffing structure by expanding employment among workers with lower educational attainment, middle-aged and older workers, and those with lower professional qualifications. However, bed capacity grows more rapidly than institutional residency, resulting in a decline in bed occupancy rates. This divergence reveals a supply–demand imbalance: capacity outpaces realized demand, which may be driven by supply-side incentives that fuel excess capacity and workforce changes that undermine perceived quality and suppress demand.</div>
+          </details>
+        </article>
       </section>
-
-      <!-- Working Papers Section -->
-      <section id="working-papers" class="content-section">
-        <h1 class="section-title">Working Papers</h1>
-        
-        <div class="paper-card working">
-          <div class="paper-badge badge-working">Working Paper</div>
-          <div class="paper-title">
-            <a href="/files/workingpapers/ltci_county_supply.pdf" target="_blank" rel="noopener">
-              长期护理保险与县域照护供给：基于不同所有制机构竞争视角
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">Working Paper</span>
-            <span class="paper-year">2025</span>
-            <span class="paper-authors">张毅，余央央</span>
-          </div>
-          <div class="paper-abstract">
-            建立城乡统筹的长期护理保险制度，对于推进我国县域农村养老服务体系建设具有重要的现实意义。本文考察了长护险覆盖农村居民对县域老年照护机构供给的影响，并结合市场进入的结构模型分析不同所有制照护机构间的策略互动行为以及竞争效应。基于全国县域照护机构注册等数据，采用双重差分法分析发现长护险覆盖农村居民能显著促进县域营利性照护机构供给，但不影响非营利性照护机构供给，主要在于营利性照护机构受到更大的经济激励。结构估计表明不同所有制照护机构间的非对称竞争会改变以非营利机构为主的县域老年照护市场格局。反事实研究表明，长护险在县域全面推广将提高照护供给规模与市场化水平，并改善县域间照护资源配置不均。本文为推动在农村实施长护险制度、实现“乡村振兴”与促进银发经济提供了经验证据和政策参考。
-          </div>
-          <div class="paper-links">
-            <a href="/files/workingpapers/ltci_county_supply.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-              PDF
-            </a>
-          </div>
-        </div>
-
-        <div class="paper-card working">
-          <div class="paper-badge badge-working">Working Paper</div>
-          <div class="paper-title">
-            <a href="/files/workingpapers/pharmaceutical_reform_pharmacy_supply.pdf" target="_blank" rel="noopener">
-              Pharmaceutical Reform and Retail Pharmacy Supply: Evidence from Separation of Prescribing and Dispensing in China
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">Working Paper</span>
-            <span class="paper-year">2025</span>
-            <span class="paper-authors">Yangyang Yu, Ying Zhai, <strong>Yi Zhang</strong> (corresponding author)</span>
-          </div>
-          <div class="paper-abstract">
-            A key concern regarding pharmaceutical reforms—particularly the separation of prescribing and dispensing—is that they may inadvertently reduce access to medicines. This paper provides the first empirical evidence showing that retail pharmacies can effectively offset the gap in medicine supply left by physicians under such reforms. Leveraging the staggered implementation of China’s pharmaceutical reform, we find that the policy significantly increased the net entry of retail pharmacies, with an average county-level increase of about 1.5 pharmacies (roughly 20% relative to the baseline mean). This expansion substantially improved access to medicines. The effect was more pronounced in counties where the reform created stronger financial incentives for retail pharmacies. However, most of the growth occurred in economically and medically better-resourced regions, raising concerns about potential unintended equity consequences.
-          </div>
-          <div class="paper-links">
-            <a href="/files/workingpapers/pharmaceutical_reform_pharmacy_supply.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-              PDF
-            </a>
-          </div>
-        </div>
-
-        <div class="paper-card working">
-          <div class="paper-badge badge-working">Working Paper</div>
-          <div class="paper-title">
-            <a href="/files/workingpapers/ltci_beds_occupancy.pdf" target="_blank" rel="noopener">
-              More Beds, Lower Occupancy? The Effect of Public Long-Term Care Insurance on Provider Behavior
-            </a>
-          </div>
-          <div class="paper-meta">
-            <span class="paper-journal">Working Paper</span>
-            <span class="paper-year">2025</span>
-            <span class="paper-authors">Tianli Yang, Yangyang Yu, <strong>Yi Zhang</strong> (co-first author & corresponding author)</span>
-          </div>
-          <div class="paper-abstract">
-            Using county-level data on facility-based eldercare providers in China, we examine how China’s Long-Term Care Insurance (LTCI) reform affects provider behavior along the intensive margin. Employing both parametric and nonparametric event-study approaches, we estimate the dynamic effects of LTCI on institutional capacity, workforce composition, and utilization. We find that the reform significantly increases both the number of eldercare institutions and overall bed capacity. It also reshapes staffing structure by expanding employment among workers with lower educational attainment, middle-aged and older workers, and those with lower professional qualifications. However, bed capacity grows more rapidly than institutional residency, resulting in a decline in bed occupancy rates. This divergence reveals a supply–demand imbalance: capacity outpaces realized demand, which may be driven by supply-side incentives that fuel excess capacity and workforce changes that undermine perceived quality and suppress demand.
-          </div>
-          <div class="paper-links">
-             <a href="/files/workingpapers/ltci_beds_occupancy.pdf" class="btn btn-outline-primary my-1 mr-1" target="_blank" rel="noopener">
-               PDF
-             </a>
-          </div>
-           <button class="abstract-toggle" onclick="toggleAbstract(this)">Abstract</button>
-        </div>
-        
-
+      <section id="publications">
+        <h2 class="section-heading">Publications</h2>
+        <h3 class="group-heading">English Publications</h3>
+        <article class="paper">
+          <h3><a href="/files/research/JAE_2021.pdf">The Impact of Parental Migration on Non-Cognitive Abilities of Left-Behind Children in Northwestern China</a></h3>
+          <p class="byline">Han Liu, Fang Chang, Hannah Corn, <strong>Yi Zhang</strong>, Yaojiang Shi</p>
+          <p class="paper-source"><cite>Journal of Asian Economics</cite>, 2021 <span aria-hidden="true">·</span> <a href="/files/research/JAE_2021.pdf" aria-label="PDF: The Impact of Parental Migration on Non-Cognitive Abilities of Left-Behind Children in Northwestern China">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">Despite the vast literature surrounding various aspects of left behind children (LBC)’s development in China, very few studies have examined the development of, and impact on their non-cognitive abilities as a result of parental migration. Using survey data consisting of 5002 eighth graders from 160 middle schools in northwestern China, this paper investigates how parental migration affects children’s non-cognitive abilities, as is measured by Big Five components of conscientiousness, extraversion, neuroticism, agreeableness, and openness, as well as children’s grit. We narrow our analysis to long run and short run migration subsamples and use the propensity score matching method to address the potential selection bias issue. Our results show that mother’s migration is particularly harmful to the development of children’s non-cognitive abilities, as mother is usually the primary caregiver and mother’s migration makes less economic contribution to the family. In the long run, LBC with migrant mother tend to have lower levels of conscientiousness and grit; they also have higher level of neuroticism (or lower level of emotional stability). In the short run, when mother migrates, children tend to have lower levels of conscientiousness, agreeableness and openness.</div>
+          </details>
+        </article>
+        <article class="paper">
+          <h3><a href="/files/research/JAE_2025_peer_effect.pdf">The Peer Effect on the Academic Performance of Rural Left-Behind Children</a></h3>
+          <p class="byline">Fang Chang, Yajie Wang, Yanan Huo, Songyan Zhang, <strong>Yi Zhang</strong>, Jian Liu</p>
+          <p class="paper-source"><cite>Journal of Asian Economics</cite>, 2025 <span aria-hidden="true">·</span> <a href="/files/research/JAE_2025_peer_effect.pdf" aria-label="PDF: The Peer Effect on the Academic Performance of Rural Left-Behind Children">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">In the context of China's dual economic structure, rural left-behind children often face prolonged parental absence, increasing their reliance on peer influence. This paper explores peer effects on math achievement using an instrumental variable approach, based on a sample of 2604 rural primary students in Shaanxi province. The results show that peers' math performance significantly improves left-behind children's scores by 0.678 standard deviations, with the strongest influence from their first- and second-best friends. Heterogeneity analysis reveals that peer effects are stronger among left-behind girls, non-boarding students, and those with moderate baseline academic performance. Mechanism analysis suggests that peer influence work through enhanced perceptions of mathematics, increased learning confidence, and improved study habits. These findings highlight the need to address educational challenges faced by left-behind children to enhance rural human capital development.</div>
+          </details>
+        </article>
+        <h3 class="group-heading">Chinese Publications</h3>
+        <article class="paper" lang="zh-Hans">
+          <h3><a href="/files/research/LTC_supply_sh.pdf">长期护理保险与老年照护机构供给：基于S市试点的证据</a></h3>
+          <p class="byline">余央央，<strong>张毅</strong>，封进</p>
+          <p class="paper-source"><cite>社会科学</cite>, 2021 <span aria-hidden="true">·</span> <a href="/files/research/LTC_supply_sh.pdf" aria-label="PDF: 长期护理保险与老年照护机构供给：基于S市试点的证据">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">引导照护供给资源合理配置是长护险制度可持续发展的关键问题之一。文章利用长护险某试点城市1152家照护机构数据，考察待遇给付模式对不同类型照护机构供给的影响。采用双重差分法的实证结果显示，优先针对居家照护提供待遇给付会引导此类机构供给率先增加。进一步，当长护险覆盖对象从城镇职工医保参保人扩大至城乡居民医保参保人时，郊区农村的居家照护机构供给随之增加，集中指数测度结果表明城乡配置不均有所缓解。文章研究表明，长护险对养老服务供给侧改革有积极作用，要进一步优化长护险制度，以提升养老服务供给能力。</div>
+          </details>
+        </article>
+        <article class="paper" lang="zh-Hans">
+          <h3><a href="/files/research/整合型照护与医疗费用控制.pdf">整合型照护与医疗费用控制——基于"认知友好社区"试点的研究</a></h3>
+          <p class="byline">余央央，翟颖，<strong>张毅</strong></p>
+          <p class="paper-source"><cite>财经研究</cite>, 2024 <span aria-hidden="true">·</span> <a href="/files/research/整合型照护与医疗费用控制.pdf" aria-label="PDF: 整合型照护与医疗费用控制——基于&quot;认知友好社区&quot;试点的研究">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">整合型照护有助于提高医疗服务效率,其成为控制医疗费用过快增长的重要途径。文章利用"认知友好社区"试点,考察这一针对慢性病防治的整合型照护模式对医疗服务利用的影响,并进行福利分析。文章使用某典型城市的老年照护统一需求评估、医保账户等数据,采用双重差分的方法,研究发现"认知友好社区"试点会使失能老人住院概率降低3%。进一步结合长期护理保险制度以及相关的异质性分析,研究发现"认知友好社区"试点对男性、城镇职工医疗保险参保人、中重度失能人群住院次数的影响更为明显。文章的影响机制是通过信息效应改善健康行为和跨部门照护资源协作来提高照护质量。最终福利分析发现,"认知友好社区"试点不仅提高失能老人的健康水平,且具有较好的经济效应。文章研究表明,促进以社区为重点的整合型照护模式发展具有推广示范作用,未来应大力推广跨部门协作。文章结论对于解决老龄化问题和医疗服务体系改革具有一定的参考意义。</div>
+          </details>
+        </article>
+        <article class="paper" lang="zh-Hans">
+          <h3><a href="/files/research/长护险资源配置效应.pdf">长期护理保险的资源配置效应——基于制度激励与照护机构市场进入的研究</a></h3>
+          <p class="byline">余央央，<strong>张毅</strong>，封进</p>
+          <p class="paper-source"><cite>经济学（季刊）</cite>, 2025 <span aria-hidden="true">·</span> <a href="/files/research/长护险资源配置效应.pdf" aria-label="PDF: 长期护理保险的资源配置效应——基于制度激励与照护机构市场进入的研究">PDF</a></p>
+          <details>
+            <summary><span class="closed">Show abstract</span><span class="open">Hide abstract</span></summary>
+            <div class="abstract">本文从理论上刻画长期护理保险对供方经济激励及市场进入的影响机理,并进行实证检验。研究发现长期护理保险促进医疗类居家机构、养老院供给,不影响提供生活照料的社区机构供给,改善了"重生活照料、轻医疗护理"格局;进一步研究发现待遇水平、报销方式对医疗照护资源的配置能力更强,在促进特定机构供给中呈不同时效性。长期护理保险带来区域配置不均主要是营利性机构更会选择进入发达地区。本文从长期护理保险制度设计的角度为优化照护资源配置提供启示。</div>
+          </details>
+        </article>
       </section>
-
-
-
-
-
-
-
-
     </main>
+    <aside class="sidebar" aria-label="Contact and background">
+      <img src="/zhangyi2026.jpg" alt="Portrait of Yi Zhang" fetchpriority="high">
+      <section class="side-block" id="contact">
+        <h2>Contact Information</h2>
+        <p>Shanghai University of Finance and Economics</p>
+        <p><a href="mailto:zhangyieco@gmail.com">zhangyieco@gmail.com</a></p>
+      </section>
+      <section class="side-block">
+        <h2>Research Interests</h2>
+        <ul><li>Health Economics</li><li>Empirical Industrial Organization</li></ul>
+      </section>
+      <section class="side-block">
+        <h2>Education</h2>
+        <ul>
+          <li><span class="degree">Ph.D. in Social Security</span>Shanghai University of Finance and Economics<br><span class="year">2022-2026</span></li>
+          <li><span class="degree">M.A. in Experimental Economics</span>Shaanxi Normal University<br><span class="year">2019-2022</span></li>
+          <li><span class="degree">B.A. in Marketing</span>Xi'an University of Posts and Telecommunications<br><span class="year">2015-2019</span></li>
+        </ul>
+      </section>
+    </aside>
   </div>
-
-  <!-- JavaScript for interactive features -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-       // Navigation setup for top navbar
-
-       // Remove all paper-links and add abstract toggle buttons
-       document.querySelectorAll('.paper-card').forEach(card => {
-         const links = card.querySelector('.paper-links');
-         if (links) links.remove();
-         
-         const meta = card.querySelector('.paper-meta');
-         const abstract = card.querySelector('.paper-abstract');
-         if (meta && abstract && !card.querySelector('.abstract-toggle')) {
-           const toggleBtn = document.createElement('button');
-           toggleBtn.className = 'abstract-toggle';
-            toggleBtn.textContent = 'Abstract';
-            toggleBtn.onclick = function() {
-              if (abstract.classList.contains('expanded')) {
-                abstract.classList.remove('expanded');
-              } else {
-                abstract.classList.add('expanded');
-              }
-            };
-           meta.parentNode.insertBefore(toggleBtn, abstract);
-         }
-       });
-      
-      // Smooth scrolling for anchor links
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-          const targetId = this.getAttribute('href');
-          if (targetId === '#') return;
-          
-          const targetElement = document.querySelector(targetId);
-          if (targetElement) {
-            e.preventDefault();
-            
-            // Update URL hash without scrolling (to allow smooth scroll)
-            history.pushState(null, null, targetId);
-            
-            // Update active link
-            updateActiveLink(targetId.substring(1));
-            
-            // Smooth scroll to target
-            window.scrollTo({
-              top: targetElement.offsetTop - 100,
-              behavior: 'smooth'
-            });
-          }
-        });
-      });
-      
-      // Update active link on scroll
-      const sections = document.querySelectorAll('.content-section');
-      const navLinks = document.querySelectorAll('.nav-link');
-      
-      function updateActiveLink(sectionId) {
-        navLinks.forEach(link => {
-          link.classList.remove('active');
-          if (link.getAttribute('href') === '#' + sectionId) {
-            link.classList.add('active');
-          }
-        });
-      }
-      
-      function onScroll() {
-        let currentSection = '';
-        const scrollPosition = window.scrollY + 150;
-        
-        sections.forEach(section => {
-          const sectionTop = section.offsetTop;
-          const sectionHeight = section.clientHeight;
-          
-          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-            currentSection = section.getAttribute('id');
-          }
-        });
-        
-        if (currentSection) {
-          updateActiveLink(currentSection);
-        }
-      }
-      
-      window.addEventListener('scroll', onScroll);
-      
-      // Initialize active link based on URL hash
-      const hash = window.location.hash;
-      if (hash) {
-        const targetElement = document.querySelector(hash);
-        if (targetElement) {
-          setTimeout(() => {
-            window.scrollTo({
-              top: targetElement.offsetTop - 100,
-              behavior: 'smooth'
-            });
-            updateActiveLink(hash.substring(1));
-          }, 100);
-        }
-      } else {
-        // Set default active link to About
-        updateActiveLink('about');
-      }
-      
-      // Handle browser back/forward buttons
-      window.addEventListener('popstate', function() {
-        const hash = window.location.hash;
-        if (hash) {
-          const targetElement = document.querySelector(hash);
-          if (targetElement) {
-            window.scrollTo({
-              top: targetElement.offsetTop - 100,
-              behavior: 'smooth'
-            });
-            updateActiveLink(hash.substring(1));
-          }
-        } else {
-          updateActiveLink('about');
-        }
-      });
-    });
-  </script>
+  <footer><a href="#top">Back to top</a></footer>
+</div>
 </body>
 </html>
