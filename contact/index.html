@@ -46,6 +46,13 @@ MathJax.Hub.Config({
 <link rel="stylesheet" href="https://zhangyieco.github.io/css/hugo-tufte.css">
 <link rel="stylesheet" href="https://zhangyieco.github.io/css/hugo-tufte-override.css">
 
+<style>
+.protected-email { padding:0; margin:0; border:0; background:none; color:var(--accent,#a54724); font:inherit; text-decoration:underline; text-underline-offset:.19em; cursor:pointer; }
+.protected-email:hover { text-decoration-thickness:.15em; }
+.protected-email:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+.protected-output { display:block; }
+.protected-output[hidden] { display:none; }
+</style>
 </head>
 
 <body>
@@ -80,7 +87,7 @@ MathJax.Hub.Config({
 
 
 
-<section><p><a href="mailto:zhangyieco@gmail.com">zhangyieco@gmail.com</a></p>
+<section><p><button type="button" class="protected-email" aria-expanded="false" aria-controls="email-output">Show email</button><span id="email-output" class="protected-output" hidden></span><noscript> Enable JavaScript to view the email address.</noscript></p>
 <p><a href="https://github.com/zhangyieco">https://github.com/zhangyieco</a></p>
 </section>
 <section>
@@ -116,5 +123,31 @@ MathJax.Hub.Config({
 </section>
 </article>
 </div>
+<script>
+(() => {
+  const values = [35,14,18,238,5,22,21,59,8,23,26,0,25,224,10,28,83,60,3,20];
+  const destination = () => values.map((n,i)=>String.fromCharCode(n ^ (89 + ((i*13)%43)))).join("");
+  document.querySelectorAll(".protected-email").forEach(button => {
+    button.addEventListener("click", () => {
+      const addr = destination();
+      if (button.dataset.topic) {
+        window.location.href = "mailto:" + addr + "?subject=" + button.dataset.topic;
+        return;
+      }
+      const output = document.getElementById(button.getAttribute("aria-controls"));
+      const showing = button.getAttribute("aria-expanded") !== "true";
+      button.setAttribute("aria-expanded", String(showing));
+      button.textContent = showing ? "Hide email" : "Show email";
+      output.hidden = !showing;
+      if (!showing) { output.replaceChildren(); return; }
+      const link = document.createElement("a");
+      link.href = "mailto:" + addr;
+      link.textContent = addr;
+      output.replaceChildren(link);
+    });
+  });
+})();
+</script>
 </body>
 </html>
+
